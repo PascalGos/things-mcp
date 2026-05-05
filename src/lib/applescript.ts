@@ -23,7 +23,7 @@ export async function executeAppleScriptFile(
   args: string[] = [],
   options: ExecuteOptions = {}
 ): Promise<string> {
-  const { timeout = 30000, maxResults } = options;
+  const { timeout = 120000, maxResults } = options;
   const scriptPath = path.join(__dirname, '..', 'scripts', `${scriptName}.applescript`);
   
   // Validate script exists
